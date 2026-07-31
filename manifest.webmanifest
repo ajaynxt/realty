@@ -1,0 +1,9 @@
+{
+  "name": "Arclune Estates Demo by AJAYNXT",
+  "short_name": "Arclune",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#A16207",
+  "icons": []
+}
